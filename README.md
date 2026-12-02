@@ -1,7 +1,7 @@
 # RAG sobre os Sumários Executivos dos Planos de Desenvolvimento de Campos da ANP
 
-#### Aluno: [Nome Sobrenome — PREENCHER](https://github.com/link_do_github)
-#### Orientadora: [Nome Sobrenome — PREENCHER](https://github.com/link_do_github)
+#### Aluno: [Ricardo da Silva Coelho](https://github.com/ricardo-coelho-4crux)
+#### Orientadora: Evelyn Batista
 
 ---
 
